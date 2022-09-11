@@ -42,9 +42,7 @@ Al hacer click en el botón niveles se puede acceder a las funcionalidades del p
 **Funciones**
 | Descripción | Figuras |
 |-------------|---------|
-| **Infografía (TIPS)**. Este recurso es una infografía donde se hace una descripción sobre el tema a estudiar en una unidad. En un futuro se puede hacer más interactivo. | 
-<img width="408" alt="Screen_Shot_2022-08-27_at_22 37 29" src="https://user-images.githubusercontent.com/65260605/189506989-3e1b61cb-f26f-44da-8e84-c0d0a7f3af6a.png">
- |
+| **Infografía (TIPS)**. Este recurso es una infografía donde se hace una descripción sobre el tema a estudiar en una unidad. En un futuro se puede hacer más interactivo. | <img width="408" alt="Screen_Shot_2022-08-27_at_22 37 29" src="https://user-images.githubusercontent.com/65260605/189506989-3e1b61cb-f26f-44da-8e84-c0d0a7f3af6a.png">|
 | **Conversiones**. El usuario debe colocar correctamente los factores de conversión para resolver el reto que se le propone. | 
 <img width="394" alt="Screen_Shot_2022-08-27_at_22 41 01" src="https://user-images.githubusercontent.com/65260605/189506993-c85cc7e2-0f86-48b1-9807-61db54c754f4.png">
  |
